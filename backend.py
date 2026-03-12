@@ -62,7 +62,7 @@ async def analyze_finances(data: UserProfile):
         """
 
         # 3. Call Gemini 2.0 Flash Model (Using 'gemini-2.0-flash' or fallback to 'gemini-1.5-flash' depending on your API access)
-        model = genai.GenerativeModel('gemini-1.5-flash') # Substitute with 'gemini-2.0-flash' when fully available in your region
+        model = genai.GenerativeModel('gemini-2.5-flash') # Substitute with 'gemini-2.0-flash' when fully available in your region
         response = model.generate_content(prompt)
 
         return {
